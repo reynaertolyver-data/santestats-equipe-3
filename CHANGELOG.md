@@ -5,6 +5,10 @@ numéros de version selon le [versionnage sémantique](https://semver.org/lang/f
 
 ## [Non publié]
 
+### Ajouté 
+
+- gestion des classes d'obésité de l'oms dans le calcul d'imc. feature+test
+
 ### Ajouté
 
 ## [0.1.0] - 2026-11-02
